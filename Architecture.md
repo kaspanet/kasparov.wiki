@@ -10,7 +10,7 @@ Kasparov is comprised of a backend data connection component \(kasparovsyncd\) a
 * **kasparovd** is a RESTful API for making queries and sending transactions
 * **rabbitmq** is an MQTT broker for receiving notifications
 
-![Kasparov Components Architecture](../docs/assets/kasparov-architecture.png)
+![Kasparov Components Architecture](/assets/kasparov-architecture.png)
 
 # Kasparov Sync Daemon \(kasparovsyncd\)
 
